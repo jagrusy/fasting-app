@@ -4,7 +4,7 @@ This document outlines conventions and guidelines for human contributors and rem
 
 ## Development Workflow
 
-1. **Pick an Issue**: Check Linear for active tasks (e.g. `GRU-6`).
+1. **Pick an Issue**: Check the private orchestration repo `jagrusy/mission-control` (`gh issue list -R jagrusy/mission-control --label product:fasted`).
 2. **Create a Feature Branch**:
    - Format: `feat/<feature-name>` (e.g., `feat/core-data-stack`)
    - Bug fixes: `fix/<issue-name>`
@@ -14,7 +14,7 @@ This document outlines conventions and guidelines for human contributors and rem
    - Run `make test` before submitting changes.
    - Run `make lint` to verify adherence to style rules.
 4. **Open a Pull Request**:
-   - Ensure PR description clearly references the Linear issue identifier (e.g. `Closes GRU-6`).
+   - Ensure PR description references the tracker issue (e.g. `Closes jagrusy/mission-control#17`).
    - GitHub Actions CI must pass 100% (Lint, iOS Build, watchOS Build, Unit Tests).
 
 ## Testing Standards
