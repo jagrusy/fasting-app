@@ -9,7 +9,7 @@
 
 ## Claim and isolate work
 
-- Read the issue, blockers, current root guide and scoped guides before edits. Record the issue, base SHA, branch, owned paths and validation plan in Linear or a local handoff if Linear is unavailable.
+- Read the issue, blockers, current root guide and scoped guides before edits. Record the issue, base SHA, branch, owned paths and validation plan in the private tracker (`jagrusy/mission-control` GitHub Issues, e.g., `jagrusy/mission-control#<N>`) or a local handoff if unavailable. Linear is retired.
 - Use one branch/worktree per issue; Codex uses `codex/<issue>-<slug>`. Preserve unrelated changes, including website/marketing drafts. Never stage the whole dirty owner checkout.
 - Prerequisites must be merged into the base, not merely labeled Done. Stacked local preparation is allowed when explicitly identified, but do not claim a dependent issue complete before its required base/review is ready.
 - At most two code implementations plus a research/review lane. One writer at a time owns a persistent model, wire contract, `project.yml`, root dependency/toolchain config or release workflow. Worktrees do not prevent semantic conflicts: coordinate a needed shared-file edit before making it.
